@@ -1,0 +1,17 @@
+Fonts of the interface. All three families are licensed under the SIL Open Font License 1.1 (OFL.txt, https://openfontlicense.org).
+Source: https://github.com/google/fonts (directory `ofl`). Converted to WOFF2 and subset with fonttools (pyftsubset).
+
+Yuji Syuku        Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)
+  yuji-syuku-core.woff2             Latin, kana and every kanji found in src/
+  yuji-syuku.woff2                  Latin, kana, JIS level 1 kanji and extras; only loaded for a glyph missing in the core file
+  yuji-syuku-macron.woff2           Modified: long o (U+014C, U+014D), built from its own o and macron
+
+Shippori Mincho   Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)
+  shippori-mincho-latin-500.woff2   Latin, medium
+  shippori-mincho-latin-700.woff2   Latin, bold
+  shippori-mincho-macron-500 / 700.woff2   Modified: long o (U+014C, U+014D), built from its own o and macron
+  shippori-mincho-jp-core.woff2     kana and every kanji found in src/, bold
+  shippori-mincho-jp-700.woff2      kana, JIS level 1 kanji and extras, bold; fallback like above
+
+Alegreya Sans     Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+  alegreya-sans-400 / 500 / 500-italic / 700.woff2   Latin
